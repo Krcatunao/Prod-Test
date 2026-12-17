@@ -1,0 +1,1431 @@
+{
+  "Soccer": [
+    {
+      "category": "Homepage Check",
+      "test_case": "Cookies and consent",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Open soccer.com in a fresh private browser session and observe the co..."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "category": "Homepage Check",
+      "test_case": "Homepage banners and primary content",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Review the top promotional / hero banners and any visible calls to ac..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Scroll through the homepage feature sections and verify that images, ..."
+        },
+        {
+          "step": 3,
+          "description": "Action: Refresh the homepage and revisit it using the site logo.\nExpected: Th..."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "category": "Homepage Check",
+      "test_case": "Mega menu and navigation",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Open each primary mega-menu category and expand one available subcate..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Select a representative subcategory and then use the browser Back con..."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "category": "Homepage Check",
+      "test_case": "Product carousels and tile behavior",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Review the homepage product carousels and move through the available ..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Check product tile pricing and any displayed Goal Club pricing / memb..."
+        },
+        {
+          "step": 3,
+          "description": "Action: On Desktop, hover over a carousel tile and thumbnail; on Mobile, tap ..."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "category": "Homepage Check",
+      "test_case": "Social feed and footer links",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Select one visible social feed post or linked image.\nExpected: The po..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Review footer social icons and open two representative footer links.\n..."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "category": "Search box functionality",
+      "test_case": "Search suggestions and relevance",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Enter a current production product name or SKU into the search field ..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Submit the search and review the first page of results.\nExpected: Res..."
+        },
+        {
+          "step": 3,
+          "description": "Action: Enter a misspelled or broad product term that should trigger a Did Yo..."
+        },
+        {
+          "step": 4,
+          "description": "Action: Review any guide/article results displayed alongside product results...."
+        }
+      ],
+      "notes": "Use an active production SKU. A1119137 is a supplied production product refer..."
+    },
+    {
+      "category": "Search box functionality",
+      "test_case": "Search results sort, filter and pagination",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Change the sort order on the search results page.\nExpected: The produ..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Apply two available filter facets one at a time, then remove them.\nEx..."
+        },
+        {
+          "step": 3,
+          "description": "Action: Review the result count and move to the next results page, if availab..."
+        },
+        {
+          "step": 4,
+          "description": "Action: Check several displayed products against the searched term and select..."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "category": "Product List Page check",
+      "test_case": "Firm Ground cleats and size conversion",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Open the Firm Ground Cleats category from the production navigation.\n..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Apply a women's size filter and review men's footwear that may use co..."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "category": "Product List Page check",
+      "test_case": "Replica jersey category and quick links",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Open the Replica Jerseys category from the navigation or a relevant q..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Select one available quick link.\nExpected: The destination matches th..."
+        },
+        {
+          "step": 3,
+          "description": "Action: Return to the category and confirm the selected category context rema..."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "category": "Product List Page check",
+      "test_case": "Product tiles, sort, filter and page navigation",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Review at least three product tiles on a category page.\nExpected: Pro..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Change the sort order and apply two available facets.\nExpected: Produ..."
+        },
+        {
+          "step": 3,
+          "description": "Action: Move between result pages and compare the product grid.\nExpected: Pag..."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "category": "Product List Page check",
+      "test_case": "Quick Buy from product listing",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: On Desktop, open Quick Buy from a product tile that offers the featur..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Select an available option and close Quick Buy without adding the ite..."
+        }
+      ],
+      "notes": "The regression reference identifies PLP Quick Buy as Desktop-only on Soccer.c..."
+    },
+    {
+      "category": "Product Detail Page",
+      "test_case": "PDP content, images and variants",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Open an available production product from a PLP and record its SKU in..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Review the image gallery and select alternate thumbnails.\nExpected: T..."
+        },
+        {
+          "step": 3,
+          "description": "Action: Inspect reviews, size / color / quantity controls, Goal Club benefits..."
+        },
+        {
+          "step": 4,
+          "description": "Action: Select an available size or color and change quantity, then return qu..."
+        }
+      ],
+      "notes": "Select an active production product; do not use the Not in Stock test item or..."
+    },
+    {
+      "category": "Product Detail Page",
+      "test_case": "PDP recommendations and widgets",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Scroll to the PDP recommendation sections such as May We Suggest or C..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Open one recommended product and return to the original PDP.\nExpected..."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "category": "Goal Club",
+      "test_case": "Goal Club content and benefits",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Open the Goal Club page or membership information from the site navig..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Review Goal Club pricing, member benefits and any visible account nav..."
+        }
+      ],
+      "notes": "Do not purchase or renew a membership in production."
+    },
+    {
+      "category": "Accounts",
+      "test_case": "Create a test account",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Open Sign In / Create Account from the header.\nExpected: The sign-in ..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Create an account using a unique @yopmail.com email and approved test..."
+        },
+        {
+          "step": 3,
+          "description": "Action: Check the Yopmail inbox if verification is required, then sign in.\nEx..."
+        }
+      ],
+      "notes": "Use a unique Yopmail address only; do not use a personal email."
+    },
+    {
+      "category": "Accounts",
+      "test_case": "Sign-in and account navigation",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Sign in using the newly created Yopmail test account.\nExpected: Sign-..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Open the account overview and review profile / communication preferen..."
+        },
+        {
+          "step": 3,
+          "description": "Action: Open Address Book and review the add / edit / delete controls; use ap..."
+        }
+      ],
+      "notes": "Do not store payment cards or personal addresses in production."
+    },
+    {
+      "category": "Favorites",
+      "test_case": "Add and remove a favorite",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: From a PLP or PDP, add one active production product to Favorites.\nEx..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Open Favorites, verify the product, then remove it.\nExpected: The cor..."
+        }
+      ],
+      "notes": "Use a production product that is currently available."
+    },
+    {
+      "category": "Shopping Cart",
+      "test_case": "Add to cart and drawer behavior",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Select a required variant / size on an available production product a..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Review the drawer contents, price, quantity, inventory / availability..."
+        },
+        {
+          "step": 3,
+          "description": "Action: Increase quantity, then return it to one; use View Cart and Continue ..."
+        },
+        {
+          "step": 4,
+          "description": "Action: Remove the item from the drawer or cart and confirm the cart count up..."
+        }
+      ],
+      "notes": "Use only active production products; do not force an unavailable inventory st..."
+    },
+    {
+      "category": "Shopping Cart",
+      "test_case": "Cart page, inventory, recommendations and live promotions",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Open the cart page with one available production item and inspect the..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Review available-to-promise / estimated delivery dates and inventory ..."
+        },
+        {
+          "step": 3,
+          "description": "Action: Review cart recommendations / Goal Club widget and open one recommend..."
+        },
+        {
+          "step": 4,
+          "description": "Action: Open the live promotions / offers page and review current production ..."
+        },
+        {
+          "step": 5,
+          "description": "Action: Remove any applied code and every cart item, then refresh the cart.\nE..."
+        }
+      ],
+      "notes": "Use only promo codes visibly advertised as live on Soccer.com; otherwise mark..."
+    },
+    {
+      "category": "Shopping & Customization",
+      "test_case": "Replica jersey name / number customization",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Open an available production replica jersey that visibly supports cus..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Open Custom Name / Number and enter a simple valid name and number.\nE..."
+        },
+        {
+          "step": 3,
+          "description": "Action: Check supported punctuation / accent characters and one unsupported c..."
+        },
+        {
+          "step": 4,
+          "description": "Action: Add the configured jersey to cart, verify the customization details a..."
+        }
+      ],
+      "notes": "Use only current production customization options; do not assume player names..."
+    },
+    {
+      "category": "Shopping & Customization",
+      "test_case": "Player selector and bulk quantity options",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: If the production jersey drawer offers Add a Player, open the player ..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Select a player shown in the live list and review the resulting produ..."
+        },
+        {
+          "step": 3,
+          "description": "Action: On a product that supports bulk quantity ordering, adjust quantities ..."
+        }
+      ],
+      "notes": "Use only players / options displayed by the live production selector."
+    },
+    {
+      "category": "Checkout",
+      "test_case": "Checkout flow to Payment only",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Add one available production item to cart and select Checkout.\nExpect..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Enter approved test shipping information and continue to shipping met..."
+        },
+        {
+          "step": 3,
+          "description": "Action: Review shipping method, discounts, delivery estimate and shipping pri..."
+        },
+        {
+          "step": 4,
+          "description": "Action: Continue to Payment and inspect the payment options, visible payment ..."
+        },
+        {
+          "step": 5,
+          "description": "Action: Exit checkout, return to cart, remove all items and verify the cart i..."
+        }
+      ],
+      "notes": "Stop at Payment. Do not enter card details, save a payment method, open Revie..."
+    }
+  ],
+  "WSS": [
+    {
+      "category": "Homepage Check",
+      "test_case": "Cookies and consent",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Open worldsoccershop.com in a fresh private browser session and obser..."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "category": "Homepage Check",
+      "test_case": "Homepage banners and content",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Review the hero and promotional banners and their visible calls to ac..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Review the homepage product and content sections.\nExpected: Images, h..."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "category": "Homepage Check",
+      "test_case": "Mega menu and navigation",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Open the primary mega menu and expand several available category link..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Select one category destination, then use browser Back.\nExpected: The..."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "category": "Homepage Check",
+      "test_case": "Product carousels and tile behavior",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Move through a homepage carousel using the arrows.\nExpected: Carousel..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Hover over a product tile and thumbnail on Desktop; tap the tile on M..."
+        },
+        {
+          "step": 3,
+          "description": "Action: Open one carousel product tile.\nExpected: The correct product detail ..."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "category": "Homepage Check",
+      "test_case": "Social feed and footer",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Select one social feed image or post.\nExpected: The social post or li..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Open two representative footer links and review the social icons.\nExp..."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "category": "Search box functionality",
+      "test_case": "Search suggestions and results",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Enter an active production product name or SKU in the search field.\nE..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Submit the search and review the first page of results.\nExpected: Res..."
+        },
+        {
+          "step": 3,
+          "description": "Action: Try a misspelled or broad term that may trigger Did You Mean.\nExpecte..."
+        },
+        {
+          "step": 4,
+          "description": "Action: Review the product results and any displayed guide / article content...."
+        }
+      ],
+      "notes": "Use an active production product; record the SKU in Notes."
+    },
+    {
+      "category": "Search box functionality",
+      "test_case": "Search result sorting, filters and pagination",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Change the sort order on the search results page.\nExpected: Products ..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Apply two available filter facets and then clear them.\nExpected: Resu..."
+        },
+        {
+          "step": 3,
+          "description": "Action: Review result count and move to the next results page where available..."
+        },
+        {
+          "step": 4,
+          "description": "Action: Check displayed product tiles against the search term and active filt..."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "category": "Product List Page check",
+      "test_case": "Firm Ground cleats and size conversion",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Open the Firm Ground Cleats category from the top navigation.\nExpecte..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Apply a women's size filter and inspect eligible men's footwear with ..."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "category": "Product List Page check",
+      "test_case": "Category sort, filters and tiles",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Open a second representative category, such as Replica Jerseys.\nExpec..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Change sort order and apply two available category filters.\nExpected:..."
+        },
+        {
+          "step": 3,
+          "description": "Action: Review at least three product tiles for images, names, price and opti..."
+        },
+        {
+          "step": 4,
+          "description": "Action: Move to another results page and return to the first page.\nExpected: ..."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "category": "Product List Page check",
+      "test_case": "Quick Buy from listing",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: On Desktop, open Quick Buy from a product tile that offers the featur..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Select an available option and close Quick Buy without adding the ite..."
+        }
+      ],
+      "notes": "Mark Mobile N/A if Quick Buy is not offered on Mobile."
+    },
+    {
+      "category": "Product Detail Page",
+      "test_case": "PDP content, images and variant selection",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Open an active production footwear or apparel PDP and record its SKU ..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Select alternate product images.\nExpected: The main image updates and..."
+        },
+        {
+          "step": 3,
+          "description": "Action: Inspect reviews, size / color options, quantity, Klarna / PayPal mess..."
+        },
+        {
+          "step": 4,
+          "description": "Action: Select an available variant and change quantity, then return it to on..."
+        }
+      ],
+      "notes": "Choose a product currently listed in production; do not use an item that is o..."
+    },
+    {
+      "category": "Product Detail Page",
+      "test_case": "PDP recommendations and related content",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Scroll to the product recommendations / related product section.\nExpe..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Open one related product and return to the original PDP.\nExpected: Th..."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "category": "Shopping & Customization",
+      "test_case": "Replica jersey customization",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Open an available production replica jersey that supports customizati..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Open Custom Name / Number and enter a valid test name and number.\nExp..."
+        },
+        {
+          "step": 3,
+          "description": "Action: Check supported punctuation / accent characters and an unsupported ch..."
+        },
+        {
+          "step": 4,
+          "description": "Action: Add the customized product to cart, verify the customized details, th..."
+        }
+      ],
+      "notes": "Use only options supported by the live production page."
+    },
+    {
+      "category": "Shopping & Customization",
+      "test_case": "Player selector and replica variant",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: If Add a Player is available on the replica jersey drawer, open the l..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Select a player from the production list and review the resulting RV ..."
+        },
+        {
+          "step": 3,
+          "description": "Action: Confirm the resulting RV product does not offer an additional Add a P..."
+        }
+      ],
+      "notes": "Use only player options displayed by the production selector."
+    },
+    {
+      "category": "Accounts",
+      "test_case": "Create a test account",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Open Sign In / Create Account.\nExpected: Sign-in and account-creation..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Create a test account using a unique @yopmail.com address and approve..."
+        },
+        {
+          "step": 3,
+          "description": "Action: Check the Yopmail inbox if verification is required and sign in.\nExpe..."
+        }
+      ],
+      "notes": "Use a unique Yopmail address only; do not use a personal email."
+    },
+    {
+      "category": "Accounts",
+      "test_case": "Account navigation and address book",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Sign in using the newly created Yopmail test account.\nExpected: The a..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Open account overview / profile sections and review the displayed inf..."
+        },
+        {
+          "step": 3,
+          "description": "Action: Open Address Book and review add / edit / delete controls; use approv..."
+        }
+      ],
+      "notes": "Do not save payment cards or personal addresses in production."
+    },
+    {
+      "category": "Favorites",
+      "test_case": "Add and remove a favorite",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Add one production product to Favorites from a PLP or PDP.\nExpected: ..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Open Favorites, verify the product and remove it.\nExpected: The item ..."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "category": "Shopping Cart",
+      "test_case": "Add to cart drawer and cart page",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Select a required option and add one available product to cart.\nExpec..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Review product details, quantity, price and any availability messagin..."
+        },
+        {
+          "step": 3,
+          "description": "Action: Increase quantity and return it to one; open View Cart.\nExpected: Qua..."
+        },
+        {
+          "step": 4,
+          "description": "Action: Remove the item and verify the empty-cart state.\nExpected: The item i..."
+        },
+        {
+          "step": 5,
+          "description": "Action: Refresh or reopen the cart.\nExpected: The cart remains empty with no ..."
+        }
+      ],
+      "notes": "Do not add gift cards for combination testing; do not submit an order."
+    },
+    {
+      "category": "Promotions",
+      "test_case": "Live production promotions only",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Open the WSS promotions / sale page and review the offers currently d..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Apply a promo code only if a code is explicitly displayed as live and..."
+        }
+      ],
+      "notes": "Use only promo codes visibly advertised as live on WSS; otherwise mark the pr..."
+    },
+    {
+      "category": "Shopping Cart",
+      "test_case": "Cart recommendations and inventory details",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Open the cart with one available production product and inspect any r..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Review available inventory / delivery date messaging where displayed...."
+        },
+        {
+          "step": 3,
+          "description": "Action: Remove all items and any applied promotion, then refresh the cart.\nEx..."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "category": "Checkout",
+      "test_case": "Checkout flow to Payment only",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Add one active production item and select Checkout.\nExpected: Checkou..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Enter approved test shipping details and continue to shipping methods..."
+        },
+        {
+          "step": 3,
+          "description": "Action: Review shipping cost, estimated transit time and any available shippi..."
+        },
+        {
+          "step": 4,
+          "description": "Action: Continue to Payment and inspect payment options, visible payment fiel..."
+        },
+        {
+          "step": 5,
+          "description": "Action: Exit checkout, remove all items and verify the cart is empty.\nExpecte..."
+        }
+      ],
+      "notes": "Stop at Payment. Do not enter payment details, save a card, open Review, subm..."
+    }
+  ],
+  "431": [
+    {
+      "category": "Homepage Check",
+      "test_case": "Cookies and consent",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Open 431sports.com in a fresh private browser session and observe the..."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "category": "Homepage Check",
+      "test_case": "Utility bar and header icons",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Review the utility bar and confirm the customization FAQ / customer s..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Select the Account, Favorites and Cart header icons.\nExpected: Each i..."
+        },
+        {
+          "step": 3,
+          "description": "Action: Return to the homepage using the site logo.\nExpected: The logo naviga..."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "category": "Homepage Check",
+      "test_case": "Mega menu navigation",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Open Shop By Sport, Official Team Store and Shop All Training / Unifo..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Select one representative destination from each menu.\nExpected: Each ..."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "category": "Homepage Check",
+      "test_case": "Hero banner and Request a Quote CTA",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Review the homepage hero banner and its visible calls to action.\nExpe..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Select the Request a Quote CTA from the hero, if displayed.\nExpected:..."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "category": "Homepage Check",
+      "test_case": "Why Clubs Choose 431 and feature cards",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Review the Why Clubs Choose 431 Sports section and its three informat..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Review the feature cards for Uniforms, Team Store, Speedy Delivery an..."
+        },
+        {
+          "step": 3,
+          "description": "Action: Review the Ready to Simplify section and its Contact Us / Find Your S..."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "category": "Homepage Check",
+      "test_case": "View Offers bar",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Locate the sticky View Offers bar and note the displayed offer count...."
+        },
+        {
+          "step": 2,
+          "description": "Action: Tap / click View Offers to expand the offers.\nExpected: The offers pa..."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "category": "Homepage Check",
+      "test_case": "Footer contact and social links",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Review Email Us, Help and Call Us contact options.\nExpected: Contact ..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Open About 431 Sports, Policies, Shop By Sport and Your Account foote..."
+        },
+        {
+          "step": 3,
+          "description": "Action: Open the Facebook and Instagram icons.\nExpected: Social links open th..."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "category": "Search box functionality",
+      "test_case": "Search suggestions and relevant products",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Enter an active production product name or SKU into the search field...."
+        },
+        {
+          "step": 2,
+          "description": "Action: Submit the search and review the first page of results.\nExpected: Sea..."
+        },
+        {
+          "step": 3,
+          "description": "Action: Select one result.\nExpected: The selected product detail page opens a..."
+        }
+      ],
+      "notes": "Use active production products and record the SKU in Notes."
+    },
+    {
+      "category": "Search box functionality",
+      "test_case": "Search result sorting, filtering and navigation",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Change the sort order on a search results page.\nExpected: Products re..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Apply two available facets and then clear them.\nExpected: Results upd..."
+        },
+        {
+          "step": 3,
+          "description": "Action: Review the result count and navigate to the next page where available..."
+        },
+        {
+          "step": 4,
+          "description": "Action: Review Search Ahead / Did You Mean suggestions where displayed.\nExpec..."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "category": "Product List Page check",
+      "test_case": "Category product grid, filters and sort",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Open a product category from the top navigation.\nExpected: The catego..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Change sort order and apply two available filters.\nExpected: The prod..."
+        },
+        {
+          "step": 3,
+          "description": "Action: Review at least three product tiles for image, name, price and availa..."
+        },
+        {
+          "step": 4,
+          "description": "Action: Navigate to another results page and return.\nExpected: Pagination wor..."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "category": "Product List Page check",
+      "test_case": "Quick Buy view",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Open Quick Buy from a product tile if the feature is displayed.\nExpec..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Select an available option and close the view without adding the item..."
+        }
+      ],
+      "notes": "Mark N/A if Quick Buy is not offered for the selected production item or device."
+    },
+    {
+      "category": "Product Detail Page",
+      "test_case": "Standard product PDP validation",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Open an active production footwear or apparel PDP and record its SKU ..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Review the image gallery and select alternate images.\nExpected: Main ..."
+        },
+        {
+          "step": 3,
+          "description": "Action: Inspect reviews, quantity, size / color options, product details and ..."
+        },
+        {
+          "step": 4,
+          "description": "Action: Select an available size / color and change quantity, then return it ..."
+        }
+      ],
+      "notes": "Use only active production products; do not force an unavailable inventory st..."
+    },
+    {
+      "category": "Product Detail Page",
+      "test_case": "Special-order product and handling message",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Open a currently listed production product that displays special-orde..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Review its product options, pricing and any handling / delivery messa..."
+        },
+        {
+          "step": 3,
+          "description": "Action: Add one item only if it is available and the Add to Cart control is e..."
+        }
+      ],
+      "notes": "Do not force inventory availability or use an out-of-stock item."
+    },
+    {
+      "category": "Product Detail Page",
+      "test_case": "Product without size selection",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Open a currently available product that does not require size selecti..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Inspect quantity, images, pricing, product details and Add to Cart co..."
+        }
+      ],
+      "notes": "Use a live product with no size requirement; mark N/A if none can be identified."
+    },
+    {
+      "category": "Accounts",
+      "test_case": "Create a test account",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Open Account / Sign In from the header.\nExpected: Sign-in and account..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Create a test account using a unique @yopmail.com email and approved ..."
+        },
+        {
+          "step": 3,
+          "description": "Action: Check the Yopmail inbox if verification is required and sign in.\nExpe..."
+        }
+      ],
+      "notes": "Use a unique Yopmail address only; do not use personal email."
+    },
+    {
+      "category": "Accounts",
+      "test_case": "Account navigation and profile",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Sign in using the newly created Yopmail test account.\nExpected: The a..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Open account overview and available profile / address sections.\nExpec..."
+        },
+        {
+          "step": 3,
+          "description": "Action: Review address management controls; use approved test data only for a..."
+        }
+      ],
+      "notes": "No saved-card checks or payment method additions in production."
+    },
+    {
+      "category": "Favorites",
+      "test_case": "Add and remove a favorite",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Add an available production product to Favorites from a PLP or PDP.\nE..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Open Favorites, verify the product and remove it.\nExpected: The selec..."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "category": "Shopping Cart",
+      "test_case": "Add to cart drawer",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Add one available production product to cart.\nExpected: The cart draw..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Review quantity, price, inventory source and available cart actions s..."
+        },
+        {
+          "step": 3,
+          "description": "Action: Increase quantity and return it to one, then remove the item.\nExpecte..."
+        }
+      ],
+      "notes": "Use only active production SKUs; do not force out-of-stock conditions."
+    },
+    {
+      "category": "Shopping Cart",
+      "test_case": "Cart page and recommendations",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Open the cart with one available production item.\nExpected: The cart ..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Review inventory / estimated availability dates and the recommended-f..."
+        },
+        {
+          "step": 3,
+          "description": "Action: Remove the item, refresh the cart and verify the empty state.\nExpecte..."
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "category": "Shopping & Customization",
+      "test_case": "Customizable product options",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Open a currently available customizable backpack, ball or other produ..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Select one available customization option and review the preview / se..."
+        },
+        {
+          "step": 3,
+          "description": "Action: Add the configured item to cart, verify the line-item details and rem..."
+        }
+      ],
+      "notes": "Use only customization options currently displayed by the live site."
+    },
+    {
+      "category": "Promotions",
+      "test_case": "Current production offers",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Open View Offers or the current 431 Sports offers page.\nExpected: Cur..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Apply a code only if explicitly shown as live and applicable to the s..."
+        }
+      ],
+      "notes": "Use only promo codes visibly advertised as live on 431 Sports; otherwise mark..."
+    },
+    {
+      "category": "Request a Quote",
+      "test_case": "Request a Quote page",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Open Request a Quote from the hero, navigation or footer.\nExpected: T..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Review required fields, validation indicators and available form cont..."
+        },
+        {
+          "step": 3,
+          "description": "Action: Navigate away or close the page without submitting the form.\nExpected..."
+        }
+      ],
+      "notes": "Do not submit a production quote request."
+    },
+    {
+      "category": "Request a Quote",
+      "test_case": "Request a Quote drawer",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Open the Request a Quote drawer / panel if available from a product o..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Review its fields and close the drawer without submitting.\nExpected: ..."
+        }
+      ],
+      "notes": "Mark N/A if the site does not expose a quote drawer."
+    },
+    {
+      "category": "Checkout",
+      "test_case": "Checkout flow to Payment only",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Add one available production item and select Checkout.\nExpected: Chec..."
+        },
+        {
+          "step": 2,
+          "description": "Action: Enter approved test shipping details and continue to shipping methods..."
+        },
+        {
+          "step": 3,
+          "description": "Action: Review available shipping method, delivery estimate, discounts and pr..."
+        },
+        {
+          "step": 4,
+          "description": "Action: Continue to Payment and inspect payment methods, visible payment fiel..."
+        },
+        {
+          "step": 5,
+          "description": "Action: Exit checkout, return to cart, remove every item and verify the empty..."
+        }
+      ],
+      "notes": "Stop at Payment. Do not enter card details, save payment information, open Re..."
+    }
+  ],
+  "SoccerPP": [
+    {
+      "category": "PlayerPass page load",
+      "test_case": "PlayerPass page load",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Open the PlayerPass entry page from the live consumer site or a currently published production link.\nExpected: The PlayerPass page loads without an error, blank content, or broken layout."
+        },
+        {
+          "step": 2,
+          "description": "Action: Refresh the page and confirm the URL remains on the expected production domain.\nExpected: Page refresh succeeds and the production page remains accessible."
+        },
+        {
+          "step": 1,
+          "description": "Action: Inspect all visible hero and promotional banners at the top of the page.\nExpected: Banners, images, headings and CTA labels render without clipping or broken images."
+        },
+        {
+          "step": 2,
+          "description": "Action: Select each visible banner CTA that is clearly a navigation link; return to the PlayerPass page after each check.\nExpected: Each CTA opens its intended production destination; no checkout or order action is triggered."
+        },
+        {
+          "step": 1,
+          "description": "Action: Inspect the visible PlayerPass navigation tabs/links (for example, My Player Portal, Uniform Kit, Recommended, Fanwear, where present).\nExpected: Only currently available navigation options appear; labels and active states are clear."
+        },
+        {
+          "step": 2,
+          "description": "Action: Open each available tab/section and return to the landing section.\nExpected: Each section loads and navigation between sections works; no roster or player data is edited."
+        }
+      ],
+      "notes": "Production-only: use records currently displayed by the live site. Do not edit roster/player data, access PP dashboards, add to cart, or place an order."
+    },
+    {
+      "category": "Carousels",
+      "test_case": "Carousels",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Locate each visible product/recommendation carousel and inspect the initial cards.\nExpected: Product tiles show images, names and prices; no blank or broken cards appear."
+        },
+        {
+          "step": 2,
+          "description": "Action: Use next/previous arrows or swipe through the carousel on the supported device.\nExpected: Carousel advances and reverses; cards remain aligned and tappable."
+        },
+        {
+          "step": 1,
+          "description": "Action: Open Find Player / Find Your Team from the production site.\nExpected: Search modal/page opens and available team/player search controls are visible."
+        },
+        {
+          "step": 2,
+          "description": "Action: Search for a club/team using a name visible in the live production suggestions or dropdown. Record the exact production club selected in Notes.\nExpected: Search results show matching production clubs/teams; selected record is available."
+        },
+        {
+          "step": 3,
+          "description": "Action: Select a player only from the live production results for the selected club/team. Record the exact player name in Notes.\nExpected: Matching production player results display and the selected player context loads correctly."
+        },
+        {
+          "step": 4,
+          "description": "Action: If a currently published production PlayerPass email link is available to the test team, open it; otherwise mark this step N/A and record that no production email link was supplied.\nExpected: A valid published production email link opens the matching PlayerPass page; no guessed or production-only link is used."
+        }
+      ],
+      "notes": "Production-only: use records currently displayed by the live site. Do not edit roster/player data, access PP dashboards, add to cart, or place an order."
+    },
+    {
+      "category": "Product tiles",
+      "test_case": "Product tiles",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Review the visible required/recommended/fanwear product tiles without adding anything to cart.\nExpected: Each tile displays the product image, product name, price and any visible size/variant controls."
+        },
+        {
+          "step": 2,
+          "description": "Action: Open one product tile and inspect the production product detail page; return to PlayerPass.\nExpected: The selected production product PDP opens and matches the tile selected."
+        }
+      ],
+      "notes": "Production-only: use records currently displayed by the live site. Do not edit roster/player data, access PP dashboards, add to cart, or place an order."
+    },
+    {
+      "category": "Mobile layout",
+      "test_case": "Mobile layout",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: On mobile browser, inspect the page header, banners, navigation and product tiles.\nExpected: Content fits the viewport; no horizontal overflow, clipped controls or unreadable text."
+        },
+        {
+          "step": 2,
+          "description": "Action: On mobile browser, tap the navigation, carousel controls and Find Player/Team search.\nExpected: Controls respond to taps and the page remains usable."
+        }
+      ],
+      "notes": "Production-only: use records currently displayed by the live site. Do not edit roster/player data, access PP dashboards, add to cart, or place an order."
+    }
+  ],
+  "431PP": [
+    {
+      "category": "PlayerPass page load",
+      "test_case": "PlayerPass page load",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: Open the PlayerPass entry page from the live consumer site or a currently published production link.\nExpected: The PlayerPass page loads without an error, blank content, or broken layout."
+        },
+        {
+          "step": 2,
+          "description": "Action: Refresh the page and confirm the URL remains on the expected production domain.\nExpected: Page refresh succeeds and the production page remains accessible."
+        },
+        {
+          "step": 1,
+          "description": "Action: Inspect all visible hero and promotional banners at the top of the page.\nExpected: Banners, images, headings and CTA labels render without clipping or broken images."
+        },
+        {
+          "step": 2,
+          "description": "Action: Select each visible banner CTA that is clearly a navigation link; return to the PlayerPass page after each check.\nExpected: Each CTA opens its intended production destination; no checkout or order action is triggered."
+        },
+        {
+          "step": 1,
+          "description": "Action: Inspect the visible PlayerPass navigation tabs/links (for example, My Player Portal, Uniform Kit, Recommended, Fanwear, where present).\nExpected: Only currently available navigation options appear; labels and active states are clear."
+        },
+        {
+          "step": 2,
+          "description": "Action: Open each available tab/section and return to the landing section.\nExpected: Each section loads and navigation between sections works; no roster or player data is edited."
+        },
+        {
+          "step": 1,
+          "description": "Action: Locate each visible product/recommendation carousel and inspect the initial cards.\nExpected: Product tiles show images, names and prices; no blank or broken cards appear."
+        },
+        {
+          "step": 2,
+          "description": "Action: Use next/previous arrows or swipe through the carousel on the supported device.\nExpected: Carousel advances and reverses; cards remain aligned and tappable."
+        },
+        {
+          "step": 1,
+          "description": "Action: Open Find Player / Find Your Team from the production site.\nExpected: Search modal/page opens and available team/player search controls are visible."
+        },
+        {
+          "step": 2,
+          "description": "Action: Search for a club/team using a name visible in the live production suggestions or dropdown. Record the exact production club selected in Notes.\nExpected: Search results show matching production clubs/teams; selected record is available."
+        },
+        {
+          "step": 3,
+          "description": "Action: Select a player only from the live production results for the selected club/team. Record the exact player name in Notes.\nExpected: Matching production player results display and the selected player context loads correctly."
+        },
+        {
+          "step": 4,
+          "description": "Action: If a currently published production PlayerPass email link is available to the test team, open it; otherwise mark this step N/A and record that no production email link was supplied.\nExpected: A valid published production email link opens the matching PlayerPass page; no guessed or production-only link is used."
+        },
+        {
+          "step": 1,
+          "description": "Action: Review the visible required/recommended/fanwear product tiles without adding anything to cart.\nExpected: Each tile displays the product image, product name, price and any visible size/variant controls."
+        },
+        {
+          "step": 2,
+          "description": "Action: Open one product tile and inspect the production product detail page; return to PlayerPass.\nExpected: The selected production product PDP opens and matches the tile selected."
+        }
+      ],
+      "notes": "Production-only: use records currently displayed by the live site. Do not edit roster/player data, access PP dashboards, add to cart, or place an order."
+    },
+    {
+      "category": "Mobile layout",
+      "test_case": "Mobile layout",
+      "steps": [
+        {
+          "step": 1,
+          "description": "Action: On mobile browser, inspect the page header, banners, navigation and product tiles.\nExpected: Content fits the viewport; no horizontal overflow, clipped controls or unreadable text."
+        },
+        {
+          "step": 2,
+          "description": "Action: On mobile browser, tap the navigation, carousel controls and Find Player/Team search.\nExpected: Controls respond to taps and the page remains usable."
+        }
+      ],
+      "notes": "Production-only: use records currently displayed by the live site. Do not edit roster/player data, access PP dashboards, add to cart, or place an order."
+    }
+  ]
+}

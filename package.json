@@ -1,0 +1,19 @@
+{
+  "name": "consumer-production-smoke-runner",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Patched production-safe Playwright smoke runner with improved storefront search, cart, media and PlayerPass handling.",
+  "scripts": {
+    "test": "playwright test",
+    "test:desktop": "playwright test --project=desktop-chromium",
+    "test:mobile": "playwright test --project=mobile-iphone-webkit",
+    "report": "playwright show-report output/html-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "dotenv": "^16.4.7"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
